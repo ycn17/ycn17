@@ -5,4 +5,4 @@
 > **Main language:** `JavaScript` <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" width="20">
 
 - ### Discord  <img src="https://cdn.simpleicons.org/discord" width="20">
-> **Link:** [Unofficial Coders](https://discord.gg/Kf4wWd72mp)
+> **Link:** [Unofficial Coders](https://discord.gg/kAbRsWN96j)
